@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="cfWingTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D7F4FF"/>
+      <stop offset="52%" stop-color="#76C2FF"/>
+      <stop offset="100%" stop-color="#4A86E8"/>
+    </linearGradient>
+    <linearGradient id="cfWingBot" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF2EC"/>
+      <stop offset="52%" stop-color="#FFB9CF"/>
+      <stop offset="100%" stop-color="#E5896B"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="#0B0C0E"/>
+  <!-- Upper translucent petal wing forming B upper bowl -->
+  <path d="M19 15h14.5c7.2 0 12.2 3.8 12.2 9.4 0 3.7-2.2 6.6-5.8 7.8C35.2 33.4 26 32.8 19 32.8V15z" fill="url(#cfWingTop)"/>
+  <!-- Lower translucent petal wing forming B lower bowl -->
+  <path d="M19 31.2h16c7.6 0 12.8 3.9 12.8 9.8 0 6-5.2 9.8-13.2 9.8H19V31.2z" fill="url(#cfWingBot)"/>
+  <!-- Inner stem & counters -->
+  <rect x="24.5" y="20" width="9" height="7.5" rx="3.75" fill="#0B0C0E"/>
+  <rect x="24.5" y="36.2" width="10.8" height="8.6" rx="4.3" fill="#0B0C0E"/>
+</svg>

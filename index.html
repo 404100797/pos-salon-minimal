@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Beauty Salon POS — 不必繁琐，开单就搞定 | pos-salon.com</title>
+  <meta name="description"
+    content="Beauty Salon POS (pos-salon.com) 专为美甲、美睫、美发与 SPA 沙龙打造。融合商家门店端、员工技师端与 PC 电脑收银端，支持苹果 iCloud 云端同步、断网离线收银保护、双轨现金立减定价与 Google Maps 在线预约。" />
+  <link rel="icon" type="image/svg+xml" href="./assets/images/logo-b.svg" />
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+
+<body>
+  <!-- Liquid Glass Optical Clarity Filter (Auto-degrades to Frosted Glass on non-Chromium browsers) -->
+  <svg class="lg-svg-defs" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="lg-refract-bar" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feGaussianBlur in="SourceGraphic" stdDeviation="2.6" edgeMode="duplicate" result="softBg" />
+        <feColorMatrix in="softBg" type="saturate" values="1.45" />
+      </filter>
+    </defs>
+  </svg>
+
+  <div class="cf-page" id="cfPage">
+
+    <!-- ======================================================================
+         FLOATING LIQUID GLASS CAPSULE HEADER
+         ====================================================================== -->
+    <header class="cf-header" id="cfHeader">
+      <div class="cf-header-inner" id="cfHeaderInner">
+        <a href="#overview" class="cf-brand" aria-label="Beauty Salon POS Home">
+          <img src="./assets/images/logo-b.svg" alt="Beauty Salon POS" class="cf-brand-icon" width="33" height="33" />
+          <span class="cf-brand-text">Beauty Salon POS</span>
+        </a>
+
+        <div class="cf-header-actions">
+          <nav class="cf-nav" id="cfDesktopNav" aria-label="Main Navigation">
+            <span class="cf-nav-lens" id="cfNavLens" aria-hidden="true"></span>
+            <a href="#overview" class="cf-nav-tab active" data-nav-sec="overview" data-i18n="nav_home">首页</a>
+            <a href="#features" class="cf-nav-tab" data-nav-sec="features" data-i18n="nav_features">核心功能</a>
+            <a href="#scenarios" class="cf-nav-tab" data-nav-sec="scenarios" data-i18n="nav_scenarios">门店场景</a>
+            <a href="#ecosystem" class="cf-nav-tab" data-nav-sec="ecosystem" data-i18n="nav_eco">硬件生态</a>
+            <button type="button" class="cf-nav-tab cf-lang-tab" id="langToggle" aria-label="Switch Language">EN /
+              中</button>
+          </nav>
+
+          <div class="cf-glow-wrap cf-header-cta-wrap">
+            <span class="cf-glow-bg" aria-hidden="true"></span>
+            <button type="button" class="cf-header-btn" data-open-demo data-i18n="nav_cta">预约实景演示</button>
+          </div>
+
+          <button type="button" class="cf-mobile-trigger" id="mobileMenuOpen" aria-label="打开菜单" aria-expanded="false">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round">
+              <line x1="4" y1="7" x2="20" y2="7"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="17" x2="20" y2="17"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile H5 Drawer -->
+    <div class="cf-mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <div class="cf-drawer-head">
+        <a href="#overview" class="cf-brand">
+          <img src="./assets/images/logo-b.svg" alt="B" width="30" height="30" />
+          <span class="cf-brand-text">Beauty Salon POS</span>
+        </a>
+        <button type="button" class="cf-drawer-close" id="mobileMenuClose" aria-label="关闭菜单">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round">
+            <path d="M18 6L6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div class="cf-drawer-links">
+        <a href="#overview" data-i18n="nav_home">首页</a>
+        <a href="#features" data-i18n="nav_features">核心功能</a>
+        <a href="#scenarios" data-i18n="nav_scenarios">门店场景</a>
+        <a href="#ecosystem" data-i18n="nav_eco">硬件生态</a>
+        <a href="#download" data-i18n="nav_try">立即体验</a>
+        <button type="button" class="cf-drawer-lang" id="langToggleMobile" aria-label="Switch Language">EN / 中</button>
+      </div>
+      <div class="cf-drawer-foot">
+        <a href="https://www.pos-salon.com/login" target="_blank" rel="noopener" class="cf-btn cf-btn-secondary"
+          data-i18n="btn_pc_login">登录 PC 收银台</a>
+        <button type="button" class="cf-btn cf-btn-primary" data-open-demo data-i18n="btn_book_demo">预约 1 对 1
+          演示</button>
+      </div>
+    </div>
+
+    <main>
+      <!-- ====================================================================
+           SECTION 1: HERO & INTERACTIVE PRODUCT REEL (#overview)
+           ==================================================================== -->
+      <section id="overview" class="cf-hero-wrap">
+        <div class="cf-bg-top" aria-hidden="true"></div>
+
+        <div class="cf-main">
+          <div class="cf-stage">
+            <!-- Left Editorial Column -->
+            <div class="cf-stage-left">
+              <h1 class="cf-headline" id="cfHeadline">
+                <span class="cf-headline-prefix" id="cfHeadlinePrefix" data-i18n="hero_prefix">不必繁琐</span><span
+                  class="cf-headline-comma" id="cfHeadlineComma">，</span>
+                <span class="cf-hl-slot" id="cfHlSlot" aria-live="polite"></span>
+              </h1>
+
+              <p class="cf-subtitle" data-i18n="hero_sub">
+                Beauty Salon POS，让沙龙的每一单收银、协作与预约都恰到好处。
+              </p>
+
+              <div class="cf-buttons">
+                <div class="cf-glow-wrap">
+                  <span class="cf-glow-bg" aria-hidden="true"></span>
+                  <a href="https://www.pos-salon.com/login" target="_blank" rel="noopener" class="cf-btn cf-btn-primary"
+                    data-i18n="btn_pc_login">登录 PC 收银台</a>
+                </div>
+                <div class="cf-glow-wrap">
+                  <span class="cf-glow-bg" aria-hidden="true"></span>
+                  <button type="button" class="cf-btn cf-btn-secondary" data-open-demo data-i18n="btn_book_demo">预约 1 对
+                    1 演示</button>
+                </div>
+              </div>
+
+              <!-- Secondary Platform Links -->
+              <div class="cf-platforms">
+                <button type="button" class="cf-plat-entry" data-open-app="store">
+                  <svg class="cf-plat-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path
+                      d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.67-.81 1.12-1.94 1-3.07-.97.04-2.14.65-2.83 1.46-.61.71-1.15 1.86-1 2.96 1.08.08 2.16-.54 2.83-1.35z" />
+                  </svg>
+                  <span data-i18n="plat_store">iPad / iPhone 商家端</span>
+                  <span class="cf-arrow-right" aria-hidden="true"></span>
+                </button>
+
+                <button type="button" class="cf-plat-entry" data-open-app="staff">
+                  <svg class="cf-plat-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="6" y="2" width="12" height="20" rx="2.5" />
+                    <line x1="12" y1="18" x2="12.01" y2="18" />
+                  </svg>
+                  <span data-i18n="plat_staff">iPhone 技师端</span>
+                  <span class="cf-arrow-right" aria-hidden="true"></span>
+                </button>
+
+                <button type="button" class="cf-plat-entry" data-open-booking>
+                  <svg class="cf-plat-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                  <span data-i18n="plat_gmaps">Google Maps 在线预约</span>
+                  <span class="cf-arrow-right" aria-hidden="true"></span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Right Column: 3D Fluttering Stippled Butterfly + Sparkling Particle Canvas -->
+            <div class="cf-stage-right" aria-hidden="true">
+              <div class="cf-canvas-stage">
+                <div class="cf-fly" id="cfFly">
+                  <div class="cf-fly-stage">
+                    <div class="cf-wing cf-wing-l cf-lobe-fore" id="wingLF">
+                      <div class="cf-wing-img"></div>
+                    </div>
+                    <div class="cf-wing cf-wing-r cf-lobe-fore" id="wingRF">
+                      <div class="cf-wing-img"></div>
+                    </div>
+                    <div class="cf-wing cf-wing-l cf-lobe-hind" id="wingLH">
+                      <div class="cf-wing-img"></div>
+                    </div>
+                    <div class="cf-wing cf-wing-r cf-lobe-hind" id="wingRH">
+                      <div class="cf-wing-img"></div>
+                    </div>
+                  </div>
+                </div>
+                <canvas class="cf-fly-particles" id="cfParticles"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <!-- Centered Interactive Product Showcase Reel -->
+          <div class="cf-intro-stage" id="cfIntroStage">
+            <div class="cf-reel-viewport">
+              <!-- Slide 0: iPad 4-Column Counter POS -->
+              <div class="cf-reel-slide active" data-reel="0">
+                <div class="cf-reel-sky cf-sky-1"></div>
+                <div class="cf-reel-brand-wm">
+                  <img src="./assets/images/logo-b.svg" alt="" width="24" height="24" />
+                  <span data-i18n="reel_0_tag">iPad 商家门店端 · 四栏双轨极速收银</span>
+                </div>
+                <div class="cf-reel-window cf-reel-wide cf-reel-wide-ipad">
+                  <div class="cf-win-dots"><span></span><span></span><span></span></div>
+                  <div class="cf-win-viewport">
+                    <img src="./assets/images/screen-ipad-pos.jpg" alt="iPad 四栏专业双轨收银真实界面" />
+                  </div>
+                </div>
+                <div class="cf-reel-float-pill">
+                  <span class="cf-pill-dot"></span>
+                  <span data-i18n="reel_0_pill">刷卡标准价 $68.00 · 现金立减 $65.96 · 自动换算</span>
+                </div>
+              </div>
+
+              <!-- Slide 1: PC Front-Desk Counter POS -->
+              <div class="cf-reel-slide" data-reel="1">
+                <div class="cf-reel-sky cf-sky-2"></div>
+                <div class="cf-reel-brand-wm">
+                  <img src="./assets/images/logo-b.svg" alt="" width="24" height="24" />
+                  <span data-i18n="reel_1_tag">PC 电脑吧台收银端 · 浏览器直达免安装</span>
+                </div>
+                <div class="cf-reel-window cf-reel-wide cf-reel-wide-pc">
+                  <div class="cf-win-dots"><span></span><span></span><span></span></div>
+                  <div class="cf-win-viewport">
+                    <img src="./assets/images/screen-pc-order.jpg" alt="PC 电脑大屏收银界面" />
+                  </div>
+                </div>
+                <div class="cf-reel-float-pill">
+                  <span class="cf-pill-dot"></span>
+                  <span data-i18n="reel_1_pill">三栏触控点单 · PAX 刷卡直连 · 一键日结对账</span>
+                </div>
+              </div>
+
+              <!-- Slide 2: Staff App Fast Order + Earnings Wallet -->
+              <div class="cf-reel-slide" data-reel="2">
+                <div class="cf-reel-sky cf-sky-3"></div>
+                <div class="cf-reel-brand-wm">
+                  <img src="./assets/images/logo-b.svg" alt="" width="24" height="24" />
+                  <span data-i18n="reel_2_tag">iPhone 员工技师端 · 极速开单与实时提成</span>
+                </div>
+                <div class="cf-reel-phones">
+                  <div class="cf-reel-phone"><img src="./assets/images/screen-staff-order.jpg" alt="员工技师端极速开单" /></div>
+                  <div class="cf-reel-phone"><img src="./assets/images/screen-staff-earnings.jpg" alt="员工技师端业绩钱包" />
+                  </div>
+                </div>
+                <div class="cf-reel-float-pill">
+                  <span class="cf-pill-dot"></span>
+                  <span data-i18n="reel_2_pill">默认绑定技师 · 批量协作加项 · 实时业绩小费透明</span>
+                </div>
+              </div>
+
+              <!-- Slide 3: Store iPhone Aesthetic & iCloud Sync -->
+              <div class="cf-reel-slide" data-reel="3">
+                <div class="cf-reel-sky cf-sky-4"></div>
+                <div class="cf-reel-brand-wm">
+                  <img src="./assets/images/logo-b.svg" alt="" width="24" height="24" />
+                  <span data-i18n="reel_3_tag">多款沙龙主题美学 · 苹果 iCloud 跨端同步</span>
+                </div>
+                <div class="cf-reel-phones">
+                  <div class="cf-reel-phone"><img src="./assets/images/screen-iphone-home-violet.jpg" alt="暮光鸢尾紫商家首页" />
+                  </div>
+                  <div class="cf-reel-phone"><img src="./assets/images/screen-iphone-home-green-en.jpg"
+                      alt="清新翡翠绿英文实拍" /></div>
+                </div>
+                <div class="cf-reel-float-pill">
+                  <span class="cf-pill-dot"></span>
+                  <span data-i18n="reel_3_pill">8 款主题换肤 · 中英双语即时切换 · 断网离线防丢</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Subtle Click-to-Unmute Voiceover Pill (Only shown if browser blocks initial autoplay) -->
+            <button type="button" class="cf-voice-prompt" id="cfVoicePrompt" aria-label="Enable Voiceover">
+              <span class="cf-vp-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span data-i18n="reel_voice_unlock">点击开启功能讲解</span>
+            </button>
+            <audio id="cfReelAudio" src="./assets/audio/reel-zh-0.m4a" preload="auto" autoplay playsinline></audio>
+
+            <!-- Dark Translucent Playback Control Bar -->
+            <div class="cf-control-bar" id="cfControlBar">
+              <button type="button" class="cf-play-btn" id="cfReelToggle" aria-label="Play or Pause" title="播放 / 暂停">
+                <svg id="cfPauseSvg" width="12" height="12" viewBox="0 0 12 12" fill="#FFFFFF">
+                  <rect x="2" y="1.5" width="3" height="9" rx="1" />
+                  <rect x="7" y="1.5" width="3" height="9" rx="1" />
+                </svg>
+                <svg id="cfPlaySvg" width="12" height="12" viewBox="0 0 12 12" fill="#FFFFFF" style="display:none;">
+                  <path d="M2.5 1.5l8 4.5-8 4.5V1.5z" />
+                </svg>
+              </button>
+              <button type="button" class="cf-ctrl-icon-btn" id="cfVoiceToggle" aria-label="Toggle Voiceover Sound"
+                aria-pressed="true" title="语音讲解开关">
+                <svg id="cfVolOnSvg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+                  <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+                  <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+                </svg>
+                <svg id="cfVolOffSvg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                  stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+                  <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+                  <line x1="23" y1="9" x2="17" y2="15" />
+                  <line x1="17" y1="9" x2="23" y2="15" />
+                </svg>
+              </button>
+              <button type="button" class="cf-ctrl-icon-btn is-active" id="cfLoopToggle"
+                aria-label="Toggle Loop Playback" aria-pressed="true" title="循环播放">
+                <svg width="13.5" height="13.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="17 1 21 5 17 9" />
+                  <path d="M3 11V9a4 4 0 0 1 4-4h14" />
+                  <polyline points="7 23 3 19 7 15" />
+                  <path d="M21 13v2a4 4 0 0 1-4 4H3" />
+                </svg>
+              </button>
+              <span class="cf-time-text" id="cfTimeText">00:00 / 00:40</span>
+              <div class="cf-track" id="cfReelTrack" role="slider" aria-label="Showcase Timeline" aria-valuemin="0"
+                aria-valuemax="100" aria-valuenow="0">
+                <div class="cf-track-ticks" id="cfTrackTicks" aria-hidden="true"></div>
+                <div class="cf-track-fill" id="cfTrackFill"></div>
+                <div class="cf-track-dot" id="cfTrackDot"></div>
+              </div>
+              <div class="cf-reel-pills">
+                <button type="button" class="cf-reel-step active" data-reel-go="0">01</button>
+                <button type="button" class="cf-reel-step" data-reel-go="1">02</button>
+                <button type="button" class="cf-reel-step" data-reel-go="2">03</button>
+                <button type="button" class="cf-reel-step" data-reel-go="3">04</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           SECTION 2: CORE FEATURES (White Surface + 5 Split Showcases)
+           ==================================================================== -->
+      <section id="features" class="cf-features">
+        <div class="cf-features-head" data-reveal>
+          <h2 class="cf-section-h2" data-i18n="feat_h2">懂美业流程，更能扛高峰</h2>
+          <p class="cf-section-desc" data-i18n="feat_desc">
+            不止是一台收银机，Beauty Salon POS 深度打通商家门店端、员工技师端与 PC 吧台大屏，让点单、协作、双轨结账与财务对账自然衔接。
+          </p>
+        </div>
+
+        <div class="cf-feature-list">
+          <!-- Feature 1: Dual Pricing & Smart POS -->
+          <article class="cf-feature-row" data-reveal>
+            <div class="cf-feat-copy">
+              <span class="cf-feat-badge" data-i18n="f1_badge">智能收银</span>
+              <h3 class="cf-feat-title" data-i18n="f1_title">双轨定价，3 秒开单</h3>
+              <p class="cf-feat-desc" data-i18n="f1_desc">
+                左右分栏选品与自定义加收一气呵成，每项服务同屏呈现刷卡价与现金立减价，支持双层折叠购物车及多卡自由拆单。
+              </p>
+            </div>
+            <div class="cf-feat-visual cf-cloud-1">
+              <div class="cf-mock-card cf-mock-wide cf-mock-wide-ipad">
+                <img src="./assets/images/screen-ipad-pos.jpg" alt="iPad 四栏收银与双轨定价" loading="lazy" />
+              </div>
+              <div class="cf-dark-bubble cf-bubble-br">
+                <div class="cf-dark-bubble-head">
+                  <img src="./assets/images/logo-b.svg" alt="" width="16" height="16" />
+                  <span data-i18n="f1_b_head">双轨定价 · 自动换算</span>
+                </div>
+                <p data-i18n="f1_b_body">法式极光胶美甲：刷卡 $68.00 / 现金立减 $65.96，支持储值、积分、礼品卡与 2–3 张信用卡自由拆单。</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Feature 2: Staff App & Co-Op Add-Ons -->
+          <article class="cf-feature-row" data-reveal>
+            <div class="cf-feat-copy">
+              <span class="cf-feat-badge" data-i18n="f2_badge">技师协作</span>
+              <h3 class="cf-feat-title" data-i18n="f2_title">人手一端，提成透明</h3>
+              <p class="cf-feat-desc" data-i18n="f2_desc">
+                登录自动绑定当前技师防错单，「我的在服」与「全店共享」清晰区分；协助同事一键批量加项，业绩与小费实时可见。
+              </p>
+            </div>
+            <div class="cf-feat-visual cf-cloud-2">
+              <div class="cf-mock-phones">
+                <div class="cf-mock-phone"><img src="./assets/images/screen-staff-orders.jpg" alt="员工端订单中心与协作加项"
+                    loading="lazy" /></div>
+                <div class="cf-mock-phone"><img src="./assets/images/screen-staff-earnings.jpg" alt="员工端业绩钱包"
+                    loading="lazy" /></div>
+              </div>
+              <div class="cf-dark-pill-bar">
+                <span class="cf-pill-orb" aria-hidden="true"></span>
+                <span data-i18n="f2_pill">批量协作加项已认领 · 预计提成与实收小费实时入账</span>
+                <span class="cf-pill-check" aria-hidden="true">✓</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Feature 3: Google Maps Online Booking & Sync -->
+          <article class="cf-feature-row" data-reveal>
+            <div class="cf-feat-copy">
+              <span class="cf-feat-badge" data-i18n="f3_badge">在线预约</span>
+              <h3 class="cf-feat-title" data-i18n="f3_title">搜店即约，一键同步</h3>
+              <p class="cf-feat-desc" data-i18n="f3_desc">
+                深度对接 Google Maps 门店主页与免下载 H5 预约页，顾客 30 秒选项目与技师，提交瞬间自动锁位至店内三端排班网格。
+              </p>
+            </div>
+            <div class="cf-feat-visual cf-cloud-3">
+              <!-- Floating Frosted Schedule Chips behind center card -->
+              <span class="cf-frost-chip cf-fc-tl" data-i18n="f3_c1">10:30 法式极光甲 · Chloe</span>
+              <span class="cf-frost-chip cf-fc-tr" data-i18n="f3_c2">14:00 日式美睫 · Mia</span>
+              <span class="cf-frost-chip cf-fc-bl" data-i18n="f3_c3">PC 15 分钟网格自动锁位</span>
+              <span class="cf-frost-chip cf-fc-br" data-i18n="f3_c4">技师日程即时推送</span>
+
+              <div class="cf-dark-modal-mock">
+                <div class="cf-dm-top">
+                  <span class="cf-dm-title">Lumina Nail &amp; Spa · Google Maps</span>
+                  <span class="cf-dm-badge" data-i18n="f3_open">营业中 · 4.9★</span>
+                </div>
+                <div class="cf-dm-body">
+                  <div class="cf-dm-row"><span data-i18n="f3_r1_k">顾客自助选品</span><strong data-i18n="f3_r1_v">法式极光猫眼甲 ·
+                      $68</strong></div>
+                  <div class="cf-dm-row"><span data-i18n="f3_r2_k">预约空档锁位</span><strong data-i18n="f3_r2_v">今天 14:00 ·
+                      Chloe</strong></div>
+                  <div class="cf-dm-row"><span data-i18n="f3_r3_k">三端同步状态</span><strong style="color:#77E5B8;"
+                      data-i18n="f3_r3_v">PC / iPad / 技师端已同步</strong></div>
+                </div>
+              </div>
+
+              <button type="button" class="cf-dark-pill-bar cf-pill-clickable" data-open-booking>
+                <span class="cf-pill-orb" aria-hidden="true"></span>
+                <span data-i18n="f3_cta">打开 Google Maps H5 在线预约</span>
+                <span class="cf-pill-check" aria-hidden="true">→</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Feature 4: iCloud Sync, Offline Protection & Salon Aesthetics -->
+          <article class="cf-feature-row" data-reveal>
+            <div class="cf-feat-copy">
+              <span class="cf-feat-badge" data-i18n="f4_badge">云端与离线</span>
+              <h3 class="cf-feat-title" data-i18n="f4_title">断网稳开单，云端自动漫游</h3>
+              <p class="cf-feat-desc" data-i18n="f4_desc">
+                高峰网络波动自动切入本地安全离线挂单，恢复联网自动防重补传；8 款沙龙主题与布局偏好通过苹果 iCloud 多机自动同步。
+              </p>
+            </div>
+            <div class="cf-feat-visual cf-cloud-4">
+              <div class="cf-mock-phones">
+                <div class="cf-mock-phone"><img src="./assets/images/screen-iphone-home-violet.jpg" alt="暮光鸢尾紫主题实拍"
+                    loading="lazy" /></div>
+                <div class="cf-mock-phone"><img src="./assets/images/screen-ipad-settings.jpg" alt="iCloud 云同步与离线队列设置"
+                    loading="lazy" /></div>
+              </div>
+              <div class="cf-dark-stack">
+                <div class="cf-dark-chip-sm" data-i18n="f4_s1">已启用 · 苹果 iCloud 跨设备配置同步</div>
+                <div class="cf-dark-chip-sm cf-chip-solid" data-i18n="f4_s2">断网离线队列守护中 · 0 丢单</div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Feature 5: Memberships, Refunds & Financial Reports -->
+          <article class="cf-feature-row" data-reveal>
+            <div class="cf-feat-copy">
+              <span class="cf-feat-badge" data-i18n="f5_badge">会员与报表</span>
+              <h3 class="cf-feat-title" data-i18n="f5_title">对账更省心，复购有章法</h3>
+              <p class="cf-feat-desc" data-i18n="f5_desc">
+                手机号秒查会员储值、积分、次卡与礼卡，完整覆盖退款与小票补打闭环；自动拆分刷卡与现金小费，一键结现与多店巡检。
+              </p>
+            </div>
+            <div class="cf-feat-visual cf-cloud-5">
+              <div class="cf-mock-card cf-mock-wide cf-mock-wide-pc">
+                <img src="./assets/images/screen-pc-order.jpg" alt="PC 吧台大屏与经营报表" loading="lazy" />
+              </div>
+              <!-- Floating White Metric Bar with Active Highlight Pill -->
+              <div class="cf-ime-bar">
+                <span class="cf-ime-active" data-i18n="f5_k1">1 实收 $3,842</span>
+                <span class="cf-ime-item" data-i18n="f5_k2">2 小费 $648</span>
+                <span class="cf-ime-item" data-i18n="f5_k3">3 一键日结</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           SECTION 3: SCENARIOS 3D COVERFLOW CAROUSEL (#scenarios)
+           ==================================================================== -->
+      <section id="scenarios" class="cf-bottom-section">
+        <div class="cf-bottom-head" data-reveal>
+          <h2 class="cf-bottom-h2" data-i18n="sc_h2">全场景覆盖，每刻都从容</h2>
+          <p class="cf-bottom-sub" data-i18n="sc_sub">
+            周末满客高峰、多技师协作加项、暗光 SPA 护理、地图新客引流或老板异地巡店，三端默契协同，让每一次服务都流畅自然。
+          </p>
+        </div>
+
+        <div class="cf-scenarios" id="cfScenarios">
+          <div class="cf-scenarios-viewport" id="cfScenariosViewport">
+            <!-- Populated dynamically via main.js -->
+          </div>
+          <div class="cf-scenarios-pagination" id="cfScenariosDots" role="tablist" aria-label="Scenario Slides"></div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           SECTION 4: HARDWARE & ECOSYSTEM COMPATIBILITY (2-Row Icon Grid)
+           ==================================================================== -->
+      <section id="ecosystem" class="cf-after-bottom">
+        <div class="cf-after-head" data-reveal>
+          <h2 class="cf-section-h2" data-i18n="eco_h2">硬件即插即用，生态全面兼容</h2>
+          <p class="cf-section-desc" data-i18n="eco_desc">
+            不绑死天价专用收银机，全面兼容您现有的 iPad、iPhone、PC 电脑与主流商用外设，接电联网即可开启三端智联营业。
+          </p>
+        </div>
+
+        <div class="cf-app-grid-wrap" data-reveal>
+          <!-- Row 1: 8 Squircle Ecosystem Tiles -->
+          <div class="cf-app-row cf-app-row-8">
+            <div class="cf-app-tile" data-tip-i18n="eco_t1">
+              <div class="cf-tile-ico" style="background:linear-gradient(135deg,#252238,#4E4288);color:#fff;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                  <rect x="3" y="4" width="18" height="16" rx="2.5" />
+                  <line x1="12" y1="17" x2="12.01" y2="17" />
+                </svg>
+              </div>
+              <span data-i18n="eco_t1">iPad 收银</span>
+            </div>
+            <div class="cf-app-tile" data-tip-i18n="eco_t2">
+              <div class="cf-tile-ico" style="background:linear-gradient(135deg,#5BA4F5,#2D74DA);color:#fff;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                  <rect x="6" y="2" width="12" height="20" rx="2.5" />
+                  <line x1="12" y1="18" x2="12.01" y2="18" />
+                </svg>
+              </div>
+              <span data-i18n="eco_t2">iPhone 掌店</span>
+            </div>
+            <div class="cf-app-tile" data-tip-i18n="eco_t3">
+              <div class="cf-tile-ico" style="background:linear-gradient(135deg,#7A6BC7,#5545A8);color:#fff;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+              </div>
+              <span data-i18n="eco_t3">技师端 App</span>
+            </div>
+            <div class="cf-app-tile" data-tip-i18n="eco_t4">
+              <div class="cf-tile-ico" style="background:linear-gradient(135deg,#25B97C,#158A5A);color:#fff;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                  <rect x="2" y="3" width="20" height="14" rx="2" />
+                  <line x1="8" y1="21" x2="16" y2="21" />
+                  <line x1="12" y1="17" x2="12" y2="21" />
+                </svg>
+              </div>
+              <span data-i18n="eco_t4">PC 吧台大屏</span>
+            </div>
+            <div class="cf-app-tile" data-tip-i18n="eco_t5">
+              <div class="cf-tile-ico" style="background:linear-gradient(135deg,#38A3F1,#1F7AD9);color:#fff;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                  <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z" />
+                </svg>
+              </div>
+              <span data-i18n="eco_t5">iCloud 同步</span>
+            </div>
+            <div class="cf-app-tile" data-tip-i18n="eco_t6">
+              <div class="cf-tile-ico" style="background:linear-gradient(135deg,#34A853,#4285F4);color:#fff;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <span data-i18n="eco_t6">Google Maps</span>
+            </div>
+            <div class="cf-app-tile" data-tip-i18n="eco_t7">
+              <div class="cf-tile-ico" style="background:linear-gradient(135deg,#007AFF,#0055C4);color:#fff;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                  <rect x="2" y="5" width="20" height="14" rx="2" />
+                  <line x1="2" y1="10" x2="22" y2="10" />
+                </svg>
+              </div>
+              <span data-i18n="eco_t7">PAX 刷卡直连</span>
+            </div>
+            <div class="cf-app-tile" data-tip-i18n="eco_t8">
+              <div class="cf-tile-ico" style="background:linear-gradient(135deg,#1D1D1F,#434348);color:#fff;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  <polyline points="9 12 11 14 15 10" />
+                </svg>
+              </div>
+              <span data-i18n="eco_t8">离线防丢保护</span>
+            </div>
+          </div>
+
+          <!-- Row 2: 6 Squircle Ecosystem Tiles -->
+          <div class="cf-app-row cf-app-row-6">
+            <div class="cf-app-tile" data-tip-i18n="eco_t9">
+              <div class="cf-tile-ico" style="background:linear-gradient(135deg,#2BC672,#199F57);color:#fff;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                  <polyline points="6 9 6 2 18 2 18 9" />
+                  <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+                  <rect x="6" y="14" width="12" height="8" />
+                </svg>
+              </div>
+              <span data-i18n="eco_t9">热敏小票打印</span>
+            </div>
+            <div class="cf-app-tile" data-tip-i18n="eco_t10">
+              <div class="cf-tile-ico" style="background:linear-gradient(135deg,#FF9B26,#E67700);color:#fff;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                  <path d="M5 12.55a11 11 0 0 1 14.08 0" />
+                  <path d="M1.42 9a16 16 0 0 1 21.16 0" />
+                  <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+                  <line x1="12" y1="20" x2="12.01" y2="20" />
+                </svg>
+              </div>
+              <span data-i18n="eco_t10">AirPrint 隔空</span>
+            </div>
+            <div class="cf-app-tile" data-tip-i18n="eco_t11">
+              <div class="cf-tile-ico" style="background:linear-gradient(135deg,#4B93F2,#296AD4);color:#fff;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                  <rect x="2" y="7" width="20" height="14" rx="2" />
+                  <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
+                  <line x1="2" y1="13" x2="22" y2="13" />
+                </svg>
+              </div>
+              <span data-i18n="eco_t11">自动弹开钱箱</span>
+            </div>
+            <div class="cf-app-tile" data-tip-i18n="eco_t12">
+              <div class="cf-tile-ico" style="background:linear-gradient(135deg,#E85D3E,#C93E23);color:#fff;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                  <polyline points="20 12 20 22 4 22 4 12" />
+                  <rect x="2" y="7" width="20" height="5" />
+                  <line x1="12" y1="22" x2="12" y2="7" />
+                  <path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z" />
+                  <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z" />
+                </svg>
+              </div>
+              <span data-i18n="eco_t12">礼品卡 / VIP</span>
+            </div>
+            <div class="cf-app-tile" data-tip-i18n="eco_t13">
+              <div class="cf-tile-ico" style="background:linear-gradient(135deg,#E86A9C,#C23F73);color:#fff;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                  <line x1="18" y1="20" x2="18" y2="10" />
+                  <line x1="12" y1="20" x2="12" y2="4" />
+                  <line x1="6" y1="20" x2="6" y2="14" />
+                </svg>
+              </div>
+              <span data-i18n="eco_t13">业绩提成报表</span>
+            </div>
+            <div class="cf-app-tile" data-tip-i18n="eco_t14">
+              <div class="cf-tile-ico" style="background:linear-gradient(135deg,#333642,#161820);color:#fff;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9">
+                  <circle cx="12" cy="12" r="10" />
+                  <line x1="2" y1="12" x2="22" y2="12" />
+                  <path
+                    d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                </svg>
+              </div>
+              <span data-i18n="eco_t14">中英双语切换</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           SECTION 5: BOTTOM CTA (#download)
+           ==================================================================== -->
+      <section id="download" class="cf-download-area" data-reveal>
+        <div class="cf-download-inner">
+          <h2 class="cf-section-h2" data-i18n="dl_h2">体验 Beauty Salon POS</h2>
+          <p class="cf-section-desc" data-i18n="dl_sub">
+            立即预约 1 对 1 实景演示，享受三端智联的新一代美业收银体验，让门店运营更从容。
+          </p>
+
+          <div class="cf-buttons cf-buttons-center">
+            <div class="cf-glow-wrap">
+              <span class="cf-glow-bg" aria-hidden="true"></span>
+              <a href="https://www.pos-salon.com/login" target="_blank" rel="noopener" class="cf-btn cf-btn-primary"
+                data-i18n="btn_pc_login">登录 PC 收银台</a>
+            </div>
+            <div class="cf-glow-wrap">
+              <span class="cf-glow-bg" aria-hidden="true"></span>
+              <button type="button" class="cf-btn cf-btn-secondary" data-open-demo data-i18n="btn_book_demo">预约 1 对 1
+                演示</button>
+            </div>
+          </div>
+
+          <div class="cf-platforms cf-platforms-center">
+            <button type="button" class="cf-plat-entry" data-open-app="store">
+              <svg class="cf-plat-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.67-.81 1.12-1.94 1-3.07-.97.04-2.14.65-2.83 1.46-.61.71-1.15 1.86-1 2.96 1.08.08 2.16-.54 2.83-1.35z" />
+              </svg>
+              <span data-i18n="plat_store">iPad / iPhone 商家端</span>
+              <span class="cf-arrow-right" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="cf-plat-entry" data-open-app="staff">
+              <svg class="cf-plat-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="6" y="2" width="12" height="20" rx="2.5" />
+                <line x1="12" y1="18" x2="12.01" y2="18" />
+              </svg>
+              <span data-i18n="plat_staff">iPhone 技师端</span>
+              <span class="cf-arrow-right" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="cf-plat-entry" data-open-booking>
+              <svg class="cf-plat-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <span data-i18n="plat_gmaps">Google Maps 在线预约</span>
+              <span class="cf-arrow-right" aria-hidden="true"></span>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ======================================================================
+         MINIMALIST CENTERED FOOTER
+         ====================================================================== -->
+    <footer class="cf-footer">
+      <p>
+        <a href="#features" data-i18n="nav_features">核心功能</a> ｜
+        <a href="#scenarios" data-i18n="nav_scenarios">门店场景</a> ｜
+        <a href="#ecosystem" data-i18n="nav_eco">硬件生态</a> ｜
+        <a href="https://www.pos-salon.com/login" target="_blank" rel="noopener" data-i18n="ft_login">收银台登录</a> ｜
+        <a href="#download" data-open-demo data-i18n="nav_cta">预约实景演示</a>
+      </p>
+      <p data-i18n="ft_line2">Beauty Salon POS (pos-salon.com) · 简体中文 / English · 兼容 iPhone / iPad / Mac / Windows</p>
+      <p>Copyright © 2026 Beauty Salon POS. All Rights Reserved.</p>
+    </footer>
+
+  </div>
+
+  <!-- ========================================================================
+       MODAL 1: APP DOWNLOAD / QR MODAL (Store & Staff Apps)
+       ======================================================================== -->
+  <div class="cf-mask" id="appModal" aria-hidden="true">
+    <div class="cf-modal cf-modal-qr" role="dialog" aria-modal="true" aria-labelledby="appModalTitle">
+      <button type="button" class="cf-modal-close" data-close-modal aria-label="关闭">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2"
+          stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+      </button>
+      <div class="cf-modal-title">
+        <img src="./assets/images/logo-b.svg" alt="" width="24" height="24" style="border-radius:6px;" />
+        <span id="appModalTitle">iPad / iPhone 商家门店端</span>
+      </div>
+      <p class="cf-modal-sub" id="appModalSub">扫码获取安装包或联系部署顾问</p>
+      <div class="cf-qr-box">
+        <img src="./assets/images/bsp-app-icon.png" alt="Beauty Salon POS App" class="cf-qr-app-img" />
+        <span class="cf-qr-hint" id="appModalCompat">iOS 15+ · iPhone &amp; iPad 原生适配</span>
+        <button type="button" class="cf-modal-cta" id="appModalDemoBtn" data-i18n="mod_get_demo">预约顾问发送安装链接</button>
+      </div>
+      <div class="cf-modal-compliance">
+        <p data-i18n="mod_comp_1">Beauty Salon POS · pos-salon.com</p>
+        <p data-i18n="mod_comp_2">同一门店账号体系 · 数据毫秒级云端互通</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       MODAL 2: 1-ON-1 LIVE DEMO BOOKING MODAL
+       ======================================================================== -->
+  <div class="cf-mask" id="demoModal" aria-hidden="true">
+    <div class="cf-modal cf-modal-form" role="dialog" aria-modal="true" aria-labelledby="demoModalTitle">
+      <button type="button" class="cf-modal-close" data-close-modal aria-label="关闭">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2"
+          stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+      </button>
+      <div class="cf-modal-title">
+        <img src="./assets/images/logo-b.svg" alt="" width="24" height="24" style="border-radius:6px;" />
+        <span id="demoModalTitle" data-i18n="dm_title">预约免费 1 对 1 实景演示</span>
+      </div>
+      <p class="cf-modal-sub" data-i18n="dm_sub">提交后 1 个工作日内为您准备专属沙龙演示环境并协助迁移旧菜单</p>
+
+      <form class="cf-form" id="cfDemoForm" novalidate>
+        <div class="cf-form-2">
+          <div class="cf-field">
+            <label for="dName" data-i18n="dm_name_l">您的称呼 *</label>
+            <input id="dName" type="text" placeholder="例如：Sophia / 陈店长" data-i18n-placeholder="dm_name_p" required />
+          </div>
+          <div class="cf-field">
+            <label for="dPhone" data-i18n="dm_phone_l">联系电话 *</label>
+            <input id="dPhone" type="tel" inputmode="numeric" autocomplete="tel" maxlength="14"
+              placeholder="(888) 666-8888" data-i18n-placeholder="dm_phone_p" required />
+          </div>
+        </div>
+        <div class="cf-field">
+          <label for="dSalon" data-i18n="dm_salon_l">沙龙名称</label>
+          <input id="dSalon" type="text" placeholder="例如：Lumina Nail & Spa" data-i18n-placeholder="dm_salon_p" />
+        </div>
+        <div class="cf-field">
+          <label data-i18n="dm_scale_l">门店规模</label>
+          <div class="cf-scale-pills" id="cfScalePills">
+            <button type="button" class="cf-scale-pill" data-scale="1-5" data-i18n="dm_s1">1–5 人</button>
+            <button type="button" class="cf-scale-pill active" data-scale="6-15" data-i18n="dm_s2">6–15 人</button>
+            <button type="button" class="cf-scale-pill" data-scale="15+" data-i18n="dm_s3">15 人以上</button>
+            <button type="button" class="cf-scale-pill" data-scale="multi" data-i18n="dm_s4">多店连锁</button>
+          </div>
+        </div>
+        <div class="cf-field">
+          <label for="dNote" data-i18n="dm_note_l">关注功能（选填）</label>
+          <input id="dNote" type="text" placeholder="例如：双轨现金立减、PAX 刷卡直连、Google Maps 在线预约"
+            data-i18n-placeholder="dm_note_p" />
+        </div>
+        <div class="cf-form-feedback" id="demoFeedback" role="status"></div>
+        <div class="cf-glow-wrap" id="demoSubmitWrap" style="width:100%;">
+          <span class="cf-glow-bg" aria-hidden="true"></span>
+          <button type="submit" class="cf-btn cf-btn-primary" id="demoSubmitBtn" style="width:100%;"
+            data-i18n="dm_submit">立即预约演示</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       MODAL 3: INTERACTIVE GOOGLE MAPS H5 ONLINE BOOKING MODAL
+       ======================================================================== -->
+  <div class="cf-mask" id="bookingModal" aria-hidden="true">
+    <div class="cf-modal cf-modal-form" role="dialog" aria-modal="true" aria-labelledby="bkModalTitle">
+      <button type="button" class="cf-modal-close" data-close-modal aria-label="关闭">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#666" stroke-width="2"
+          stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+      </button>
+      <div class="cf-modal-title">
+        <span class="cf-gmaps-dot" aria-hidden="true"></span>
+        <span id="bkModalTitle" data-i18n="bk_title">Google Maps · H5 在线预约</span>
+      </div>
+      <p class="cf-modal-sub">Lumina Nail &amp; Spa · 888 Fifth Ave · (888) 666-8888</p>
+
+      <form class="cf-form" id="cfBookingForm" novalidate>
+        <div class="cf-field">
+          <label data-i18n="bk_srv_l">选择服务项目</label>
+          <div class="cf-bk-choices" id="bkSrvRow">
+            <button type="button" class="cf-bk-chip active" data-srv="0" data-price="68" data-i18n="bk_srv0">法式极光猫眼甲 ·
+              $68</button>
+            <button type="button" class="cf-bk-chip" data-srv="1" data-price="118" data-i18n="bk_srv1">日式山茶花美睫 ·
+              $118</button>
+            <button type="button" class="cf-bk-chip" data-srv="2" data-price="138" data-i18n="bk_srv2">手足焕亮双享 ·
+              $138</button>
+          </div>
+        </div>
+        <div class="cf-form-2">
+          <div class="cf-field">
+            <label data-i18n="bk_time_l">选择今日时段</label>
+            <div class="cf-bk-choices" id="bkTimeRow">
+              <button type="button" class="cf-bk-chip" data-time="10:30">10:30</button>
+              <button type="button" class="cf-bk-chip active" data-time="14:00">14:00</button>
+              <button type="button" class="cf-bk-chip" data-time="16:30">16:30</button>
+            </div>
+          </div>
+          <div class="cf-field">
+            <label data-i18n="bk_tech_l">指定技师</label>
+            <div class="cf-bk-choices" id="bkTechRow">
+              <button type="button" class="cf-bk-chip active" data-tech="Chloe">Chloe</button>
+              <button type="button" class="cf-bk-chip" data-tech="Mia">Mia</button>
+              <button type="button" class="cf-bk-chip" data-tech="Lucas">Lucas</button>
+            </div>
+          </div>
+        </div>
+        <div class="cf-form-2">
+          <div class="cf-field">
+            <label for="bName" data-i18n="bk_name_l">顾客称呼 *</label>
+            <input id="bName" type="text" placeholder="例如：Olivia" data-i18n-placeholder="bk_name_p" required />
+          </div>
+          <div class="cf-field">
+            <label for="bPhone" data-i18n="bk_phone_l">手机号（接收提醒）*</label>
+            <input id="bPhone" type="tel" inputmode="numeric" autocomplete="tel" maxlength="14"
+              placeholder="(888) 666-8888" required />
+          </div>
+        </div>
+        <div class="cf-form-feedback" id="bookingFeedback" role="status"></div>
+        <div class="cf-glow-wrap" id="bkSubmitWrap" style="width:100%;">
+          <span class="cf-glow-bg" aria-hidden="true"></span>
+          <button type="submit" class="cf-btn cf-btn-primary" id="bkSubmitBtn" style="width:100%;"
+            data-i18n="bk_submit">确认预约 · 实时同步至店内三端</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="./assets/js/main.js"></script>
+</body>
+
+</html>
