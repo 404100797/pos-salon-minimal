@@ -559,16 +559,16 @@
 
   const REEL_TRACKS = {
     zh: [
-      { src: "./assets/audio/reel-zh-0.m4a", dur: 13.52 },
-      { src: "./assets/audio/reel-zh-1.m4a", dur: 12.72 },
-      { src: "./assets/audio/reel-zh-2.m4a", dur: 12.20 },
-      { src: "./assets/audio/reel-zh-3.m4a", dur: 12.48 }
+      { src: "./assets/audio/reel-zh-0.mp3", dur: 14.18 },
+      { src: "./assets/audio/reel-zh-1.mp3", dur: 13.03 },
+      { src: "./assets/audio/reel-zh-2.mp3", dur: 13.49 },
+      { src: "./assets/audio/reel-zh-3.mp3", dur: 13.70 }
     ],
     en: [
-      { src: "./assets/audio/reel-en-0.m4a", dur: 13.11 },
-      { src: "./assets/audio/reel-en-1.m4a", dur: 14.66 },
-      { src: "./assets/audio/reel-en-2.m4a", dur: 13.47 },
-      { src: "./assets/audio/reel-en-3.m4a", dur: 14.97 }
+      { src: "./assets/audio/reel-en-0.mp3", dur: 11.81 },
+      { src: "./assets/audio/reel-en-1.mp3", dur: 12.60 },
+      { src: "./assets/audio/reel-en-2.mp3", dur: 12.79 },
+      { src: "./assets/audio/reel-en-3.mp3", dur: 14.42 }
     ]
   };
 
