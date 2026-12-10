@@ -928,6 +928,31 @@ html[lang="en"] .cf-headline-comma {
   box-shadow: 0 4px 14px -6px rgba(0, 0, 0, 0.1);
 }
 
+/* Unified Dark Obsidian Bezel for iPad Screenshots (Matching iPhone Bezel System) */
+.cf-ipad-bezel {
+  position: relative;
+  z-index: 2;
+  background: #14151A;
+  border-radius: 18px;
+  padding: 6px;
+  overflow: hidden;
+  box-shadow: 0 24px 54px -16px rgba(20, 34, 62, 0.34);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.cf-ipad-screen {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #FFFFFF;
+}
+
+.cf-ipad-screen img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
 .cf-reel-window {
   position: relative;
   z-index: 2;
@@ -1396,7 +1421,7 @@ html[lang="en"] .cf-headline-comma {
   width: min(88%, 492px);
 }
 
-.cf-mock-wide img {
+.cf-mock-wide > img {
   width: 100%;
   height: auto;
   display: block;
@@ -2253,21 +2278,35 @@ html[lang="en"] .cf-headline-comma {
   .cf-stage-right { width: 260px; height: 220px; }
   .cf-canvas-stage { width: 270px; height: 270px; top: -20px; }
 
-  .cf-intro-stage { width: calc(100% - 28px); aspect-ratio: 16 / 10.5; border-radius: 14px; }
-  .cf-reel-slide { padding: 38px 14px 48px; }
-  .cf-reel-wide-ipad { width: 74%; }
-  .cf-reel-wide-pc { width: 86%; }
+  .cf-intro-stage { width: calc(100% - 28px); aspect-ratio: auto; height: 382px; border-radius: 16px; }
+  .cf-reel-slide { padding: 52px 14px 82px; }
+  .cf-reel-wide { transform: none; }
+  .cf-reel-wide-ipad { width: 76%; max-width: 300px; }
+  .cf-reel-wide-pc { width: 88%; max-width: 344px; }
+  .cf-ipad-bezel { padding: 4.5px; border-radius: 14px; }
+  .cf-ipad-screen { border-radius: 10px; }
+  .cf-reel-phones { gap: 14px; height: 100%; width: 100%; }
+  .cf-reel-phone {
+    height: 100%;
+    max-height: 236px;
+    padding: 3.5px;
+    border-radius: 20px;
+    box-shadow: 0 16px 36px -12px rgba(20, 34, 62, 0.28);
+  }
+  .cf-reel-phone img { height: 100%; width: auto; border-radius: 17px; }
   .cf-reel-brand-wm { top: 10px; left: 10px; font-size: 10.5px; padding: 4px 9px 4px 5px; }
   .cf-voice-prompt { top: 10px; right: 10px; font-size: 10.5px; padding: 4px 10px; gap: 6px; }
   .cf-control-bar { gap: 6px; padding: 0 9px; height: 32px; }
-  .cf-reel-float-pill { bottom: 44px; font-size: 10.5px; padding: 6px 11px; max-width: 92%; overflow: hidden; text-overflow: ellipsis; }
+  .cf-reel-float-pill { bottom: 48px; font-size: 10.5px; padding: 6px 11px; max-width: 92%; overflow: hidden; text-overflow: ellipsis; }
   .cf-reel-pills { display: none; }
 
   .cf-features { padding: 68px 18px 72px; border-bottom-left-radius: 24px; border-bottom-right-radius: 24px; }
   .cf-feature-list { margin-top: 48px; gap: 60px; }
-  .cf-feat-visual { height: 310px; padding: 16px; border-radius: 18px; }
+  .cf-feat-visual { height: 320px; padding: 16px; border-radius: 18px; }
+  .cf-mock-phone { padding: 3.5px; border-radius: 20px; }
+  .cf-mock-phone img { border-radius: 17px; }
   .cf-mock-wide-ipad { width: 84%; }
-  .cf-mock-wide-pc { width: 94%; }
+  .cf-mock-wide-pc { width: 92%; }
   .cf-dark-bubble { max-width: 220px; right: 12px; bottom: 12px; padding: 10px 12px; }
   .cf-dark-pill-bar { font-size: 11px; padding: 7px 12px; bottom: 12px; max-width: 92%; overflow: hidden; text-overflow: ellipsis; }
   .cf-frost-chip { display: none; }
